@@ -1,55 +1,26 @@
-<div align="center">
-  <h1>Olá, eu sou o Daniel! 👋</h1>
-  <p><strong>Junior Software Engineer | Back-end Specialist</strong></p>
-</div>
+### Daniel Telecken Schäfer
 
-### 🚀 **Sobre mim**
+Graduando em Ciência da Computação na **UFFS** (Erechim, RS) e Técnico em Informática pelo **IFRS**.  
+Passo a maior parte do tempo construindo sistemas back-end, ferramentas nativas e experimentos com dados e LLMs.
 
-Sou **Técnico em Informática** e graduando em **Ciência da Computação**. Focado em construir soluções escaláveis focadas no **Back-end**, explorando o melhor dos ecossistemas **Node.js** e **Java**.
+Atualmente sou desenvolvedor e bolsista de extensão em Dados e Machine Learning na UFFS, trabalhando com bases públicas do SISDEPEN em Python e Pandas. Antes disso, fiz estágio em desenvolvimento web na COTRIEL criando um sistema interno integrado aos dados do ERP Protheus.
 
-- 🌍 Localizado em **Erechim, RS**.
-- 🎓 Cursando **Ciência da Computação** (UFFS).
-- 🎯 Buscando a primeira oportunidade como **Desenvolvedor Junior**.
+#### Projetos em destaque
 
----
+- **[balatro-mod-manager-android](https://github.com/danitsdev/balatro-mod-manager-android)** (`Kotlin`) - App Android nativo para gerenciar mods de Balatro via API da Thunderstore, com importação ZIP/SAF e releases automáticos de APK no GitHub Actions. *5.500+ downloads.*
+- **[micafetch](https://github.com/danitsdev/micafetch)** (`C# / .NET NativeAOT`) - Ferramenta CLI de diagnóstico de sistema para Windows sem dependências externas, chamando APIs Win32/NT diretamente em vez de WMI ou PowerShell. Binário único de ~2,6 MB rodando em ~6 ms.
+- **[CodeShame](https://github.com/danitsdev/CodeShame)** (`TypeScript / Next.js / PostgreSQL`) - Plataforma full-stack de revisão e pontuação de código com LLMs usando Vercel AI SDK, tRPC e Drizzle ORM.
+- **[nibs](https://github.com/danitsdev/nibs)** (`Rust`) - Utilitário CLI/TUI para limpeza segura de disco no Linux que identifica caches de build/containers e ignora segredos por padrão.
+- **[Lost_Edition](https://github.com/danitsdev/Lost_Edition)** (`Lua`) - Expansão open source para Balatro com mais de 70 módulos customizados, mantida com a comunidade.
+- **[rpg_inventory_api](https://github.com/danitsdev/rpg_inventory_api)** (`Java / Spring Boot`) - API REST com JPA, filtros, validações e tratamento global de erros.
 
-### 🛠️ **Tech Stack**
+#### Stack
 
-#### **Back-end**
+`Java` · `Spring Boot` · `C#` · `.NET` · `TypeScript` · `Node.js` · `Python` · `Kotlin` · `Rust` · `PostgreSQL` · `MySQL` · `Docker` · `Linux`
 
-<div>
-  <img src="https://img.shields.io/badge/node.js-black?style=for-the-badge&logo=nodedotjs&logoColor=5849BE" alt="Node.js" />
-  <img src="https://img.shields.io/badge/nestjs-black?style=for-the-badge&logo=nestjs&logoColor=5849BE" alt="NestJS" />
-  <img src="https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript&logoColor=5849BE" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk&logoColor=5849BE" alt="Java" />
-  <img src="https://img.shields.io/badge/spring-black?style=for-the-badge&logo=spring&logoColor=5849BE" alt="Spring Boot" />
-</div>
+#### Contato
 
-#### **Front-end**
+- LinkedIn: [linkedin.com/in/danits](https://www.linkedin.com/in/danits)
+- Email: [danielteleckenschafer@gmail.com](mailto:danielteleckenschafer@gmail.com)
 
-<div>
-  <img src="https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5&logoColor=5849BE" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css&logoColor=5849BE" alt="CSS" />
-  <img src="https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript&logoColor=5849BE" alt="Javascript" />
-  <img src="https://img.shields.io/badge/react-black?style=for-the-badge&logo=react&logoColor=5849BE" alt="React" />
-  <img src="https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=5849BE" alt="Next.js" />
-</div>
-
-#### **Databases & ORM**
-<div>
-  <img src="https://img.shields.io/badge/postgresql-black?style=for-the-badge&logo=postgresql&logoColor=5849BE" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/mysql-black?style=for-the-badge&logo=mysql&logoColor=5849BE" alt="MySQL" />
-  <img src="https://img.shields.io/badge/mongodb-black?style=for-the-badge&logo=mongodb&logoColor=5849BE" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/redis-black?style=for-the-badge&logo=redis&logoColor=5849BE" alt="Redis" />
-  <img src="https://img.shields.io/badge/prisma-black?style=for-the-badge&logo=prisma&logoColor=5849BE" alt="Prisma" />
-</div>
-
-#### **Tools**
-
-<div>
-  <img src="https://img.shields.io/badge/git-black?style=for-the-badge&logo=git&logoColor=5849BE" alt="Git" />
-  <img src="https://img.shields.io/badge/github-black?style=for-the-badge&logo=github&logoColor=5849BE" alt="Github" />
-  <img src="https://img.shields.io/badge/docker-black?style=for-the-badge&logo=docker&logoColor=5849BE" alt="Docker" />
-  <img src="https://img.shields.io/badge/fedora-black?style=for-the-badge&logo=fedora&logoColor=5849BE" alt="Fedora" />
-  <img src="https://img.shields.io/badge/insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE" alt="Insomnia" />
-</div>
+<sub><em>"Yes, that should work."</em></sub>
